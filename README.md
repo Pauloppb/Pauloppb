@@ -5,7 +5,11 @@ Sou de Campo Grande, MS. Crio ferramentas web para automatizar o trabalho da equ
 ## 🛠️ Tecnologias
 
 • Python
+
+
 • JavaScript
+
+
 • HTML/CSS
 
 ## 🧰 Projetos
